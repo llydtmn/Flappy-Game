@@ -88,12 +88,12 @@ function draw(){
   ctx.fillStyle='#e8740c';ctx.beginPath();ctx.moveTo(11,8);ctx.lineTo(28,6);ctx.lineTo(13,13);ctx.closePath();ctx.fill();ctx.stroke();
   ctx.restore();
   if(state==='play')text(score,W/2,70,44);
-  if(state==='ready'){text('Flappy Bird',W/2,H*.3,34);text('Tap to start',W/2,H*.62,20)}
+  if(state==='ready'){text('Flappy Troy',W/2,H*.3,34);text('Pinduta to start',W/2,H*.62,20)}
   if(state==='over'){
-    text('Game over',W/2,H*.33,34);
+    text('Bobo Yarn!',W/2,H*.33,34);
     text('Score: '+score,W/2,H*.45,22);
     text('Best: '+best,W/2,H*.52,22);
-    text('Tap to play again',W/2,H*.65,18);
+    text('Tap to uyag again',W/2,H*.65,18);
   }
 }
 function loop(){update();draw();requestAnimationFrame(loop)}
